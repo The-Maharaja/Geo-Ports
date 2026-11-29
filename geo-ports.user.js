@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Geo-ports
 // @namespace    geo-ports
-// @version      1.5.0
-// @description  Geo-ports: adds custom airport buildings (Delhi, Bengaluru, Tokyo, Hong Kong, Shanghai) to GeoFS. Models load only when you are nearby.
+// @version      1.6.0
+// @description  Geo-ports: adds custom airport buildings (Delhi, Bengaluru, Tokyo, Hong Kong, Shanghai, Beijing) to GeoFS. Models load only when you are nearby.
 // @author       The-Maharaja
 // @match        *://geo-fs.com/*
 // @match        *://*.geo-fs.com/*
@@ -180,6 +180,19 @@
             alt: 3.5,
             heading: 0.0,
             scale: 1.0,
+            mode: "absolute",
+            loadRadius: 20000
+        },
+
+        /* ---- Beijing Capital (ZBAA) ---- */
+        {
+            name: "ZBAA Beijing Capital West Tower",
+            url: "https://cdn.jsdelivr.net/gh/rdpsitw/place-to-put-models@main/ZBAAWtower.glb",
+            lat: 40.080241,
+            lon: 116.585233,
+            alt: 95.0,
+            heading: 64.1,
+            scale: 4.0,
             mode: "absolute",
             loadRadius: 20000
         }
