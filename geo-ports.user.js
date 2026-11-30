@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Geo-ports
 // @namespace    geo-ports
-// @version      1.6.0
+// @version      1.7.0
 // @description  Geo-ports: adds custom airport buildings (Delhi, Bengaluru, Tokyo, Hong Kong, Shanghai, Beijing) to GeoFS. Models load only when you are nearby.
 // @author       The-Maharaja
 // @match        *://geo-fs.com/*
@@ -134,6 +134,18 @@
             loadRadius: 20000,
             // The tile that holds the old default airport buildings (the same tile greenairways' old OSM addon blocked).
             hideTiles: ["10_1672_385"]
+        },
+
+        {
+            name: "VHHH Hong Kong Tower (south)",
+            url: "https://cdn.jsdelivr.net/gh/rdpsitw/place-to-put-models@main/HKGtower.glb",
+            lat: 22.310210,
+            lon: 113.921530,
+            alt: 12.0,
+            heading: 70.0,
+            scale: 3.526,
+            mode: "absolute",
+            loadRadius: 20000
         },
 
         /* ---- Tokyo Haneda (RJTT) ---- */
