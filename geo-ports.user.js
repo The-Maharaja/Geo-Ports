@@ -109,6 +109,16 @@
             loadRadius: 20000
         },
         {
+            name: "BLR T1",
+            url: "https://cdn.jsdelivr.net/gh/rdpsitw/place-to-put-models@main/BLR T1.glb",
+            lat: 13.200438,
+            lon: 77.710730,
+            alt: 895.00,
+            heading: 90.0,
+            scale: 1.070,
+            mode: "absolute"
+        },
+        {
             name: "BLR Water Tank and Plane Spotter",
             url: "https://cdn.jsdelivr.net/gh/SpeedBird4284/GeoFS-3D-buildings@main/Water tank + Plane spotter.glb",
             lat: 13.210214,
@@ -120,14 +130,16 @@
             loadRadius: 20000
         },
         {
-    name: "Indian Flag",
-    modelUrl: "https://cdn.jsdelivr.net/gh/The-Maharaja/BLR-T1-for-geofs@main/Indian%20flag.glb",
-    lat: 13.198722,
-    lon: 77.709631,
-    alt: 894.60,
-    heading: 90.0,
-    scale: 1.00
-},
+            name: "Indian Flag",
+            modelUrl: "https://cdn.jsdelivr.net/gh/The-Maharaja/BLR-T1-for-geofs@main/Indian%20flag.glb",
+            lat: 13.198722,
+            lon: 77.709631,
+            alt: 894.60,
+            heading: 90.0,
+            scale: 1.00,
+            mode: "absolute",
+            loadRadius: 20000
+        },
 
         /* ---- Hong Kong (VHHH) ---- */
         {
