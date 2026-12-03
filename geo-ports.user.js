@@ -119,6 +119,15 @@
             mode: "absolute",
             loadRadius: 20000
         },
+        {
+    name: "Indian Flag",
+    modelUrl: "https://cdn.jsdelivr.net/gh/The-Maharaja/BLR-T1-for-geofs@main/Indian%20flag.glb",
+    lat: 13.198722,
+    lon: 77.709631,
+    alt: 894.60,
+    heading: 90.0,
+    scale: 1.00
+},
 
         /* ---- Hong Kong (VHHH) ---- */
         {
