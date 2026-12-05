@@ -2,7 +2,7 @@
 
 **Custom airport buildings for [GeoFS](https://www.geo-fs.com).** Hand-modelled terminals and towers, placed where they stand in the real world, loaded only when you're close enough to see them.
 
-Join the [discord server](https://github.com/The-Maharaja/Geo-Ports/) for project status and development updates!
+Join the [discord server](https://discord.gg/6ApHKKuHap) for project status and development updates!
 
 ![Delhi ATC Tower in GeoFS](https://github.com/user-attachments/assets/bbe9b002-7aa2-46ea-8e48-5764a58c7db0)
 
