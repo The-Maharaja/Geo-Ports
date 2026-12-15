@@ -19,11 +19,13 @@ Join the [discord server](https://discord.gg/6ApHKKuHap) for project status and 
 | Airport | Buildings | Status |
 | --- | --- | --- |
 | Delhi (VIDP) | ATC Tower | ✅ Available |
-| Bengaluru (VOBL) | ATC Tower, cargo building (DHL, FedEx, UPS), Shell gas station, IndiGo MRO, Blue Dart Express Terminal 2, arch and plane-spotting tower, water tank and plane spotter | ✅ Available |
+| Bengaluru (VOBL) | Terminal 1, Indian Flag, ATC Tower, cargo building (DHL, FedEx, UPS), Shell gas station, IndiGo MRO, Blue Dart Express Terminal 2, arch and plane-spotting tower, water tank and plane spotter | ✅ Available |
 | Hong Kong (VHHH) | Terminal 1, south tower | ✅ Available |
 | Tokyo Haneda (RJTT) | Terminal 1, tower | ✅ Available |
 | Shanghai Pudong (ZSPD) | Terminal 1, tower | ✅ Available |
 | Beijing Capital (ZBAA) | West tower | ✅ Available |
+| Dubai International (OMDB) | ✅ Available |
+
 
 More buildings and airports are on the way. Want to add one? See [Contributing](#contributing).
 
@@ -77,10 +79,11 @@ The full steps are in the **[Contribution Guide](ContributionGuide.md)**.
 ## Credits
 
 - **Delhi ATC Tower:** The-Maharaja
-- **Bengaluru (VOBL) buildings:** used with permission
-  - ATC tower, cargo building (DHL, FedEx, UPS), Shell gas station, IndiGo MRO, Blue Dart Express Terminal 2: from [greenairways](https://github.com/greenairways)'s Bengaluru work
-  - Arch and plane-spotting tower, water tank and plane spotter: from [SpeedBird4284](https://github.com/SpeedBird4284)'s [GeoFS-3D-buildings](https://github.com/SpeedBird4284/GeoFS-3D-buildings)
-- **Tokyo Haneda (RJTT) Terminal 1 and tower, Hong Kong (VHHH) Terminal 1 and south tower, Shanghai Pudong (ZSPD) Terminal 1 and tower, Beijing Capital (ZBAA) west tower:** [rdpsitw](https://github.com/rdpsitw), used with permission. The Hong Kong model is an optimised copy (same geometry, smaller file and textures).
+- **Bengaluru (VOBL) buildings:** SpeedBird and The-Maharaja
+  - ATC tower, cargo building (DHL, FedEx, UPS), Shell gas station, IndiGo MRO, Blue Dart Express Terminal 2, Terminal 1, and Indian Flag.
+  - Arch and plane-spotting tower, water tank and plane spotter
+- **Tokyo Haneda (RJTT) Terminal 1 and tower, Hong Kong (VHHH) Terminal 1 and south tower, Shanghai Pudong (ZSPD) Terminal 1 and tower, Beijing Capital (ZBAA) west tower:** [rdpsitw](https://github.com/rdpsitw), used with permission.
+- **Dubai International (OMDB):** 3D buildings addon, Thank you!
 - **Hiding the old Hong Kong airport buildings:** uses the same map tile as [greenairways](https://github.com/greenairways)'s old GeoFS OSM Airport Models, used with permission
 
 Everyone who contributes a model is credited here.
