@@ -230,7 +230,7 @@
             loadRadius: 20000
         },
         /* ---- Dubai International (OMDB) ---- */
-         {
+        {
         "name": "OMDB - Dubai International Airport (Credit to GeoFS 3D buildings Addon)",
         "modelUrl": "https://raw.githubusercontent.com/TotallyRealElonMusk/GeoFS-3D-Buildings/main/3D%20models/dxbgeofs6.5.glb",
         "lat": 25.2532,
@@ -238,7 +238,7 @@
         "alt": 1.950,
         "heading": 121.5,
         "scale": 1.26
-    }
+        }
     ];
 
     /* ================= DEFAULT-BUILDING REMOVER =================
