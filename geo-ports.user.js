@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Geo-ports
 // @namespace    geo-ports
-// @version      1.7.0
+// @version      1.9.0
 // @description  Geo-ports: adds custom airport buildings (Delhi, Bengaluru, Tokyo, Hong Kong, Shanghai, Beijing) to GeoFS. Models load only when you are nearby.
 // @author       The-Maharaja
 // @match        *://geo-fs.com/*
@@ -228,7 +228,17 @@
             scale: 4.0,
             mode: "absolute",
             loadRadius: 20000
-        }
+        },
+        /* ---- Dubai International (OMDB) ---- */
+         {
+        "name": "OMDB - Dubai International Airport (Credit to GeoFS 3D buildings Addon)",
+        "modelUrl": "https://raw.githubusercontent.com/TotallyRealElonMusk/GeoFS-3D-Buildings/main/3D%20models/dxbgeofs6.5.glb",
+        "lat": 25.2532,
+        "lon": 55.3595,
+        "alt": 1.950,
+        "heading": 121.5,
+        "scale": 1.26
+    }
     ];
 
     /* ================= DEFAULT-BUILDING REMOVER =================
