@@ -185,7 +185,17 @@
             mode: "absolute",
             loadRadius: 20000
         },
-
+ /* ---- Los Angeles International (KLAX) ---- */
+        {
+    name: "KLAX Tower",
+    url: "https://cdn.jsdelivr.net/gh/rdpsitw/place-to-put-models@main/KLAXtower.glb",
+    lat: 33.943990,
+    lon: -118.404280,
+    alt: 43.38,
+    heading: 82.4,
+    scale: 2.300,
+    mode: "absolute"
+},
         /* ---- Beijing Capital (ZBAA) ---- */
         {
             name: "ZBAA Beijing Capital West Tower",
