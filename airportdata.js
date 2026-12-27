@@ -195,6 +195,7 @@
     heading: 82.4,
     scale: 2.300,
     mode: "absolute"
+   loadRadius: 20000
 },
         /* ---- Beijing Capital (ZBAA) ---- */
         {
