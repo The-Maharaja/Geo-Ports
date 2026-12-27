@@ -194,7 +194,7 @@
     alt: 43.38,
     heading: 82.4,
     scale: 2.300,
-    mode: "absolute"
+    mode: "absolute",
    loadRadius: 20000
 },
         /* ---- Beijing Capital (ZBAA) ---- */
